@@ -31,7 +31,7 @@ account_prefix = 'stars'
 key_name = 'relayer'
 store_prefix = 'ibc'
 max_gas = 2000000
-gas_price = { price = 0.025, denom = 'ustarx' }
+gas_price = { price = 0.025, denom = 'ustars' }
 gas_adjustment = 0.1
 clock_drift = '300s'
 trusting_period = '2days'
