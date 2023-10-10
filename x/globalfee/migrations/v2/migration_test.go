@@ -9,7 +9,7 @@ import (
 	sdk "github.com/cosmos/cosmos-sdk/types"
 	moduletestutil "github.com/cosmos/cosmos-sdk/types/module/testutil"
 
-	"github.com/public-awesome/stargaze/v12/x/alloc"
+	"github.com/public-awesome/stargaze/v12/x/globalfee"
 	"github.com/public-awesome/stargaze/v12/x/globalfee/exported"
 	v2 "github.com/public-awesome/stargaze/v12/x/globalfee/migrations/v2"
 	"github.com/public-awesome/stargaze/v12/x/globalfee/types"
@@ -28,7 +28,7 @@ func (ms mockSubspace) GetParamSet(_ sdk.Context, ps exported.ParamSet) {
 }
 
 func TestMigrateStore(t *testing.T) {
-	encCfg := moduletestutil.MakeTestEncodingConfig(alloc.AppModuleBasic{})
+	encCfg := moduletestutil.MakeTestEncodingConfig(globalfee.AppModuleBasic{})
 	cdc := encCfg.Codec
 
 	storeKey := sdk.NewKVStoreKey(types.ModuleName)
